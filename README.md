@@ -29,3 +29,7 @@ After the local version is finalized, this project can be deployed to a subdomai
 `lifehistory.nusaibanusratzaman.me`
 
 The current site is static, so it can be hosted easily on Vercel.
+
+## Architecture
+
+[Components, data flow and maintenance notes](ARCHITECTURE.md)
